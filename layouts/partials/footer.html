@@ -155,10 +155,10 @@
     function checkScreenWidth() {
       var container = document.getElementById('sakana-widget-container');
       if (!container) return;
-      if (window.innerWidth <= 960) {
+      if (window.innerWidth <= 960 || window.innerHeight <= 640) {
         container.style.display = 'none';
       } else {
-        
+        container.style.display = 'block';
       }
     }
 

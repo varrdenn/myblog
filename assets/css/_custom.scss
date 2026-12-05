@@ -6,15 +6,16 @@
     --sys-font-family: "仓耳今楷03", -apple-system, BlinkMacSystemFont, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
     --accent: #2d96bd;
     --accent-light: rgba(45,150,189,0.08);
-    --bold-color: rgb(220,20,60);
+    --bold-color: inherit;
     --bold-weight: 700;
-    --bold-radius: 4px;
-    --bold-padding: 0 2px;
-    --highlight-bg-light: red;
-    --highlight-bg-dark: #3464ff;
-    --highlight-color: white;
-    --highlight-radius: 5px;
-    --highlight-padding: 2px;
+    --bold-radius: 0;
+    --bold-padding: 0;
+    --highlight-bg-light: #fff3bf;
+    --highlight-bg-dark: rgba(191,144,32,0.28);
+    --highlight-color: #5c4300;
+    --highlight-color-dark: #f2d184;
+    --highlight-radius: 4px;
+    --highlight-padding: 0.12em 0.28em;
     --shadow-sm: 0 1px 4px rgba(0,0,0,0.04);
     --shadow-md: 0 2px 8px rgba(0,0,0,0.07), 0 4px 20px rgba(0,0,0,0.05);
     --shadow-lg: 0 4px 16px rgba(0,0,0,0.12), 0 8px 30px rgba(0,0,0,0.1);
@@ -51,43 +52,156 @@ body {
 .single .content,
 .article-content {
     font-family: var(--sys-font-family);
-    font-size: 1.2rem;
-    line-height: 2;
+    font-size: 1rem;
+    line-height: 1.75;
     max-width: 740px;
-    margin: 0 auto;
-    text-align: justify;
-    word-break: break-word;
+    margin: 1rem auto;
+    text-align: left;
+    overflow-wrap: break-word;
+    font-kerning: normal;
 }
 
 .single .content p,
 .article-content p {
-    margin-bottom: 1.2em;
+    margin: 0.75em 0;
     text-indent: 0;
 }
 
-.single .content h1, .article-content h1 {
-    font-size: 1.8rem;
+.single .content :is(h1, h2, h3, h4, h5, h6),
+.article-content :is(h1, h2, h3, h4, h5, h6) {
+    position: relative;
+    color: inherit;
     font-weight: 700;
-    margin-top: 2em;
-    border-bottom: 2px solid var(--accent-light);
-    padding-bottom: 0.3em;
-}
-.single .content h2, .article-content h2 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-top: 1.8em;
-    border-left: 4px solid var(--accent);
-    padding-left: 0.6em;
-}
-.single .content h3, .article-content h3 {
-    font-size: 1.3rem;
-    font-weight: 700;
-    margin-top: 1.5em;
-    border-left: 3px solid rgba(45,150,189,0.45);
-    padding-left: 0.5em;
+    line-height: 1.3;
+    scroll-margin-top: calc(var(--header-height, 3.5rem) + 1rem);
 }
 
-/* ========== 加粗与文字高亮（参考 Obsidian CSS） ========== */
+.single .content h1,
+.single .content h2,
+.article-content h1,
+.article-content h2 {
+    font-size: 1.5rem;
+    margin: 2.1rem 0 0.9rem;
+    padding-bottom: 0.38rem;
+    border-bottom: 1px solid var(--fixit-border, #e3e3e3);
+}
+
+.single .content h3,
+.article-content h3 {
+    font-size: 1.25rem;
+    margin: 1.7rem 0 0.7rem;
+}
+
+.single .content h4,
+.article-content h4 {
+    font-size: 1.08rem;
+    margin: 1.45rem 0 0.6rem;
+}
+
+.single .content h5,
+.article-content h5 {
+    font-size: 1rem;
+    margin: 1.3rem 0 0.55rem;
+}
+
+.single .content h6,
+.article-content h6 {
+    margin: 1.2rem 0 0.5rem;
+    color: var(--fixit-secondary, #8b949e);
+    font-size: 0.92rem;
+}
+
+.single .content > .content-title-duplicate {
+    display: none;
+}
+
+.single .content > .content-title-duplicate + h2 {
+    margin-top: 0.9rem;
+}
+
+/* 将 LoveIt 默认可见的 # / | 标题标记改为悬停时出现的锚点 */
+.single .content :is(h1, h2, h3, h4, h5, h6) > .header-mark,
+.article-content :is(h1, h2, h3, h4, h5, h6) > .header-mark {
+    position: absolute;
+    top: 50%;
+    left: -1.25rem;
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    color: var(--accent, #2d96bd);
+    font-size: 0.82em;
+    font-weight: 600;
+    opacity: 0;
+    text-decoration: none;
+    transform: translateY(-50%);
+    transition: opacity 0.18s ease;
+}
+
+.single .content :is(h1, h2, h3, h4, h5, h6) > .header-mark::before,
+.article-content :is(h1, h2, h3, h4, h5, h6) > .header-mark::before {
+    content: "#";
+    margin: 0;
+    color: inherit;
+}
+
+.single .content :is(h1, h2, h3, h4, h5, h6):hover > .header-mark,
+.single .content :is(h1, h2, h3, h4, h5, h6):target > .header-mark,
+.article-content :is(h1, h2, h3, h4, h5, h6):hover > .header-mark,
+.article-content :is(h1, h2, h3, h4, h5, h6):target > .header-mark {
+    opacity: 1;
+}
+
+.single .content a,
+.article-content a {
+    color: var(--accent, #2d96bd);
+    text-decoration: none;
+    text-underline-offset: 0.18em;
+}
+
+.single .content a:hover,
+.article-content a:hover {
+    color: var(--fixit-link-hover, #2983bb);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+
+.single .content ul,
+.single .content ol,
+.article-content ul,
+.article-content ol {
+    margin: 0.7rem 0;
+    padding-left: 1.75rem;
+}
+
+.single .content :is(ul, ol) :is(ul, ol),
+.article-content :is(ul, ol) :is(ul, ol) {
+    margin: 0.25rem 0;
+    padding-left: 1.35rem;
+}
+
+.single .content li,
+.article-content li {
+    margin: 0.3rem 0;
+}
+
+.single .content li::marker,
+.article-content li::marker {
+    color: var(--fixit-secondary, #8b949e);
+}
+
+.single .content li:hover::marker,
+.article-content li:hover::marker {
+    color: var(--accent, #2d96bd);
+}
+
+.single .content li > input[type="checkbox"],
+.article-content li > input[type="checkbox"] {
+    margin: 0 0.45rem 0 -1.25rem;
+    accent-color: var(--accent, #2d96bd);
+    vertical-align: middle;
+}
+
+/* ========== 加粗与文字高亮 ========== */
 .single .content strong,
 .article-content strong {
     color: var(--bold-color);
@@ -107,12 +221,31 @@ body {
 [theme="dark"] .single .content mark,
 [theme="dark"] .article-content mark {
     background: var(--highlight-bg-dark);
-    color: var(--highlight-color);
+    color: var(--highlight-color-dark);
 }
 
 [theme="dark"] .single .content strong,
 [theme="dark"] .article-content strong {
-    color: var(--bold-color);
+    color: #ddd;
+}
+
+[theme="dark"] .single .content h1,
+[theme="dark"] .single .content h2,
+[theme="dark"] .article-content h1,
+[theme="dark"] .article-content h2 {
+    border-bottom-color: var(--fixit-border-dark, #454545);
+}
+
+[theme="dark"] .single .content h6,
+[theme="dark"] .article-content h6,
+[theme="dark"] .single .content li::marker,
+[theme="dark"] .article-content li::marker {
+    color: var(--fixit-secondary-dark, #7d8792);
+}
+
+[theme="dark"] .single .content .footnotes,
+[theme="dark"] .article-content .footnotes {
+    border-top-color: var(--fixit-border-dark, #454545);
 }
 
 /* ========== 卡片阴影增强 ========== */
@@ -134,63 +267,239 @@ body {
     border: 1px solid var(--global-border-color, #eee);
 }
 
-/* ========== 代码块不溢出 ========== */
-pre, code {
-    white-space: pre-wrap !important;
-    word-wrap: break-word !important;
-    overflow-wrap: break-word !important;
-}
-pre {
-    overflow-x: auto !important;
-    max-width: 100%;
-    border-radius: 8px;
-}
-code { word-break: break-all; }
-.highlight pre { white-space: pre-wrap !important; word-break: break-all; }
-.single .content code, .article-content code {
-    background: rgba(45,150,189,0.08);
-    color: #b3214f;
-    padding: 0.15em 0.35em;
+/* ========== 行内代码与代码块 ========== */
+.single .content :not(pre) > code,
+.article-content :not(pre) > code {
+    display: inline;
+    padding: 0.2em 0.4em;
     border-radius: 4px;
+    background: rgba(175, 184, 193, 0.2);
+    color: #26323d;
+    font-size: 0.875em;
+    line-height: 1.45;
+    white-space: break-spaces;
+    overflow-wrap: break-word;
 }
-.single .content pre code, .article-content pre code {
-    background: transparent;
-    color: inherit;
+
+.single .content pre,
+.article-content pre {
+    max-width: 100%;
+    margin: 0.8rem 0;
+    padding: 0.75rem 0.9rem;
+    overflow-x: auto;
+    border: 1px solid var(--fixit-border, #e3e3e3);
+    border-radius: 6px;
+    background: #f3f7fb;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    tab-size: 4;
+    white-space: pre;
+    word-break: normal;
+}
+
+.single .content pre code,
+.article-content pre code {
+    display: block;
+    min-width: max-content;
     padding: 0;
     border-radius: 0;
-}
-[theme="dark"] .single .content code,
-[theme="dark"] .article-content code {
-    background: rgba(85,189,226,0.1);
-    color: #e5bf78;
-}
-[theme="dark"] .single .content pre code,
-[theme="dark"] .article-content pre code {
     background: transparent;
     color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    white-space: inherit;
+    word-break: normal;
 }
 
-/* ========== 块引用美化 ========== */
-blockquote {
-    border-left: 3px solid var(--accent);
-    background: rgba(45,150,189,0.06);
-    padding: 12px 18px;
-    margin: 1em 0;
-    border-radius: 0 6px 6px 0;
+.single .content .highlight,
+.article-content .highlight {
+    max-width: 100%;
+    margin: 0.8rem 0;
+    overflow: hidden;
+    border: 1px solid var(--fixit-border, #e3e3e3);
+    border-radius: 6px;
+    background: #f3f7fb;
 }
 
-[theme="dark"] blockquote {
-    border-left-color: #55bde2;
-    background: rgba(85,189,226,0.08);
+.single .content .highlight pre,
+.article-content .highlight pre {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+[theme="dark"] .single .content :not(pre) > code,
+[theme="dark"] .article-content :not(pre) > code {
+    background: rgba(99, 110, 123, 0.4);
+    color: #c5d1dc;
+}
+
+[theme="dark"] .single .content pre,
+[theme="dark"] .article-content pre,
+[theme="dark"] .single .content .highlight,
+[theme="dark"] .article-content .highlight {
+    border-color: var(--fixit-border-dark, #454545);
+    background: #2a333d;
+}
+
+/* ========== 引用块 ========== */
+.single .content blockquote,
+.article-content blockquote {
+    margin: 1rem 0;
+    padding: 0.1rem 1rem;
+    border-left: 4px solid var(--fixit-border, #e3e3e3);
+    border-radius: 0;
+    background: transparent;
+    color: #697681;
+}
+
+.single .content blockquote p,
+.article-content blockquote p {
+    margin: 0.45rem 0;
+}
+
+.single .content blockquote :is(ul, ol),
+.article-content blockquote :is(ul, ol) {
+    margin: 0.45rem 0;
+}
+
+[theme="dark"] .single .content blockquote,
+[theme="dark"] .article-content blockquote {
+    border-left-color: var(--fixit-border-dark, #454545);
+    background: transparent;
+    color: #9ba3aa;
+}
+
+/* ========== 表格 ========== */
+.single .content table,
+.article-content table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0.9rem 0;
+    overflow-x: auto;
+    border: 1px solid #d8e2ec;
+    border-radius: 6px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #f9fbfe;
+}
+
+.single .content thead,
+.article-content thead {
+    background: #e3ebf4;
+}
+
+.single .content th,
+.single .content td,
+.article-content th,
+.article-content td {
+    min-width: 6rem;
+    padding: 0.45rem 0.85rem;
+    border-right: 1px solid #d8e2ec;
+    border-bottom: 1px solid #d8e2ec;
+    text-align: left;
+    vertical-align: top;
+}
+
+.single .content tr > :last-child,
+.article-content tr > :last-child {
+    border-right: 0;
+}
+
+.single .content tbody > tr:last-child > *,
+.article-content tbody > tr:last-child > * {
+    border-bottom: 0;
+}
+
+.single .content tbody > tr:nth-child(odd),
+.article-content tbody > tr:nth-child(odd) {
+    background: rgba(45, 150, 189, 0.025);
+}
+
+.single .content tbody > tr:hover,
+.article-content tbody > tr:hover {
+    background: rgba(45, 150, 189, 0.065);
+}
+
+[theme="dark"] .single .content table,
+[theme="dark"] .article-content table {
+    border-color: #4b5867;
+    background: #26303a;
+}
+
+[theme="dark"] .single .content thead,
+[theme="dark"] .article-content thead {
+    background: #303b47;
+}
+
+[theme="dark"] .single .content th,
+[theme="dark"] .single .content td,
+[theme="dark"] .article-content th,
+[theme="dark"] .article-content td {
+    border-color: #4b5867;
+}
+
+[theme="dark"] .single .content tbody > tr:nth-child(odd),
+[theme="dark"] .article-content tbody > tr:nth-child(odd) {
+    background: rgba(85, 189, 226, 0.045);
+}
+
+[theme="dark"] .single .content tbody > tr:hover,
+[theme="dark"] .article-content tbody > tr:hover {
+    background: rgba(85, 189, 226, 0.09);
+}
+
+/* ========== 分隔线与图片 ========== */
+.single .content hr,
+.article-content hr {
+    height: 1px;
+    margin: 2rem 0;
+    border: 0;
+    background: linear-gradient(90deg, transparent, var(--fixit-border, #e3e3e3) 15%, var(--fixit-border, #e3e3e3) 85%, transparent);
+}
+
+[theme="dark"] .single .content hr,
+[theme="dark"] .article-content hr {
+    background: linear-gradient(90deg, transparent, var(--fixit-border-dark, #454545) 15%, var(--fixit-border-dark, #454545) 85%, transparent);
 }
 
 /* ========== 图片居中（参考 yaozhuwa@CSS.css） ========== */
 .single .content img,
 .article-content img {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 1.25rem auto;
     border-radius: 6px;
+}
+
+.single .content figure,
+.article-content figure {
+    margin: 1.25rem 0;
+    text-align: center;
+}
+
+.single .content figure img,
+.article-content figure img {
+    margin-bottom: 0.5rem;
+}
+
+.single .content .image-caption,
+.article-content .image-caption {
+    color: var(--fixit-secondary, #8b949e);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.single .content .footnotes,
+.article-content .footnotes {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--fixit-border, #e3e3e3);
+    color: var(--fixit-secondary, #8b949e);
+    font-size: 0.82rem;
+    line-height: 1.6;
 }
 
 /* ========== FixIt 暗色模式全局 ========== */
@@ -449,7 +758,28 @@ blockquote {
     .polaroid { margin-bottom: 12px; }
     .polaroid-inner { padding: 6px 6px 28px; }
     .gallery-zoom-img { border-width: 8px; max-width: 95vw; }
-    .single .content, .article-content { font-size: 1.05rem; }
+    .single .content,
+    .article-content {
+        padding: 0 14px;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+    .single .content h1,
+    .single .content h2,
+    .article-content h1,
+    .article-content h2 {
+        margin-top: 1.8rem;
+        font-size: 1.35rem;
+    }
+    .single .content h3,
+    .article-content h3 {
+        margin-top: 1.5rem;
+        font-size: 1.18rem;
+    }
+    .single .content :is(h1, h2, h3, h4, h5, h6) > .header-mark,
+    .article-content :is(h1, h2, h3, h4, h5, h6) > .header-mark {
+        display: none;
+    }
 }
 @media (max-width: 480px) {
     .gallery-photos { column-count: 1; max-width: 340px; margin: 0 auto; }
@@ -473,8 +803,11 @@ blockquote {
     flex-shrink: 0;
     position: sticky;
     top: calc(var(--header-height, 3.5rem) + 1.25rem);
-    max-height: calc(100vh - var(--header-height, 3.5rem) - 2.5rem);
+    /* Reserve room for the fixed Sakana mascot in the lower-left corner. */
+    max-height: calc(100vh - var(--header-height, 3.5rem) - 400px);
+    max-height: calc(100dvh - var(--header-height, 3.5rem) - 400px);
     overflow-y: auto;
+    scrollbar-gutter: stable;
     background: color-mix(in srgb, var(--fixit-bg, #fff) 94%, var(--accent, #2d96bd) 6%);
     border-radius: 16px;
     padding: 18px 14px 14px;
@@ -484,12 +817,25 @@ blockquote {
     line-height: 1.55;
     scrollbar-width: thin;
     overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
 }
 
 .post-sidebar::-webkit-scrollbar { width: 4px; }
 .post-sidebar::-webkit-scrollbar-thumb {
     background-color: color-mix(in srgb, var(--fixit-secondary, #8b949e) 35%, transparent);
     border-radius: 4px;
+}
+
+.post-sidebar::-webkit-scrollbar-thumb:hover {
+    background-color: color-mix(in srgb, var(--accent, #2d96bd) 58%, transparent);
+}
+
+@media (min-width: 961px) and (max-height: 640px) {
+    /* The mascot is hidden on short screens, so the sidebar can use that space. */
+    .post-sidebar {
+        max-height: calc(100vh - var(--header-height, 3.5rem) - 2.5rem);
+        max-height: calc(100dvh - var(--header-height, 3.5rem) - 2.5rem);
+    }
 }
 
 .post-sidebar-header {
@@ -688,7 +1034,8 @@ blockquote {
     min-width: 220px !important;
     max-width: 220px !important;
     flex-shrink: 0;
-    display: block !important;
+    display: flex !important;
+    flex-direction: column;
     visibility: visible !important;
     box-sizing: border-box;
     padding: 16px 12px 12px !important;
@@ -696,7 +1043,9 @@ blockquote {
     border-radius: 16px;
     background: color-mix(in srgb, var(--fixit-bg, #fff) 94%, var(--accent, #2d96bd) 6%);
     box-shadow: 0 12px 36px rgba(37, 56, 75, 0.08), 0 2px 8px rgba(37, 56, 75, 0.04);
-    max-height: calc(100vh - var(--header-height, 3.5rem) - 2.5rem);
+    /* Keep the panel above the fixed music player in the lower-right corner. */
+    max-height: calc(100vh - var(--header-height, 3.5rem) - 122px);
+    max-height: calc(100dvh - var(--header-height, 3.5rem) - 122px);
     overflow: hidden;
     scrollbar-width: thin;
     overscroll-behavior: contain;
@@ -712,6 +1061,7 @@ blockquote {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
+    flex-shrink: 0;
     gap: 10px;
     padding: 0 4px;
 }
@@ -770,6 +1120,7 @@ blockquote {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-shrink: 0;
     gap: 8px;
     margin: 10px 4px 8px;
     padding-bottom: 10px;
@@ -783,7 +1134,9 @@ blockquote {
 }
 
 .single-layout #toc-auto .toc-content {
-    max-height: calc(100vh - var(--header-height, 3.5rem) - 9.2rem);
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: none;
     overflow-y: auto;
     padding-right: 3px;
     font-size: 0.76rem !important;

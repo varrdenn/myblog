@@ -170,3 +170,69 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('resize', scheduleTocUpdate);
     setTimeout(updateTocNavigation, 180);
 });
+
+// ========== 隐藏与页头标题重复的正文一级标题 ==========
+document.addEventListener('DOMContentLoaded', function () {
+    var pageTitle = document.querySelector('.single > .single-title');
+    var contentTitle = document.querySelector('.single .content > h1');
+    if (!pageTitle || !contentTitle) return;
+
+    var normalize = function (text) {
+        return (text || '').replace(/\s+/g, ' ').trim();
+    };
+
+    if (normalize(pageTitle.textContent) === normalize(contentTitle.textContent)) {
+        contentTitle.classList.add('content-title-duplicate');
+    }
+});
+
+// ========== 右侧目录避开固定音乐播放器 ==========
+document.addEventListener('DOMContentLoaded', function () {
+    var toc = document.getElementById('toc-auto');
+    if (!toc) return;
+
+    var player = document.querySelector('.aplayer.aplayer-fixed');
+    if (!player) return;
+
+    var updateTimer = 0;
+
+    function updateTocPlayerClearance() {
+        if (window.matchMedia('(max-width: 1080px)').matches) {
+            toc.style.removeProperty('max-height');
+            return;
+        }
+
+        var playerBody = player.querySelector('.aplayer-body');
+        var playerList = player.querySelector('.aplayer-list');
+        if (!playerBody) return;
+
+        var bodyRect = playerBody.getBoundingClientRect();
+        var listRect = playerList ? playerList.getBoundingClientRect() : null;
+        var playerTop = bodyRect.top;
+
+        if (listRect && listRect.width > 0 && listRect.height > 0) {
+            playerTop = Math.min(playerTop, listRect.top);
+        }
+
+        var headerHeight = document.getElementById('header-desktop')?.offsetHeight || 56;
+        var tocTop = headerHeight + 20;
+        var musicClearance = window.innerHeight - playerTop + 20;
+        var availableHeight = Math.floor(window.innerHeight - tocTop - musicClearance);
+
+        toc.style.maxHeight = Math.max(120, availableHeight) + 'px';
+    }
+
+    function scheduleTocPlayerUpdate() {
+        clearTimeout(updateTimer);
+        updateTimer = setTimeout(updateTocPlayerClearance, 40);
+    }
+
+    new MutationObserver(scheduleTocPlayerUpdate).observe(player, {
+        subtree: true,
+        attributes: true,
+        attributeFilter: ['class', 'style']
+    });
+
+    window.addEventListener('resize', scheduleTocPlayerUpdate);
+    setTimeout(updateTocPlayerClearance, 180);
+});
