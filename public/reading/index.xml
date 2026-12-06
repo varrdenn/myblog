@@ -10,15 +10,8 @@
 		
 		
 		
-			<lastBuildDate>Tue, 28 Jul 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate></lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/reading/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>好书</title>
-				<link>http://localhost:1313/reading/%E5%A5%BD%E4%B9%A6/</link>
-				<pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/reading/%E5%A5%BD%E4%B9%A6/</guid>
-				<description>&lt;p&gt;《以日为鉴》&lt;br&gt;&#xA;《筚路维艰：中国社会主义路径的五次选择》&lt;br&gt;&#xA;《邓小平时代》&lt;br&gt;&#xA;《剑桥中华人民共和国史》-此书适合作为工具书，内容太多太大了。&lt;br&gt;&#xA;《亲密关系》&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>
