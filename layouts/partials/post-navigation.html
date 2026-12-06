@@ -1,0 +1,77 @@
+{{ $previous := .PrevInSection }}
+{{ $next := .NextInSection }}
+
+<style>
+  .post-navigation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+    margin: 3rem 0 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--border-color);
+  }
+
+  .post-nav-item {
+    min-width: 0;
+  }
+
+  .post-nav-next {
+    text-align: right;
+  }
+
+  .post-nav-label {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: var(--secondary-text);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  .post-nav-link {
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .post-nav-link:hover,
+  .post-nav-link:focus-visible {
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .post-nav-empty {
+    color: var(--secondary-text);
+  }
+
+  @media screen and (max-width: 600px) {
+    .post-navigation {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .post-nav-next {
+      text-align: left;
+    }
+  }
+</style>
+
+<nav class="post-navigation" aria-label="文章翻页">
+  <div class="post-nav-item post-nav-prev">
+    <span class="post-nav-label">上一篇</span>
+    {{ with $previous }}
+      <a class="post-nav-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ else }}
+      <span class="post-nav-empty">已经是第一篇</span>
+    {{ end }}
+  </div>
+
+  <div class="post-nav-item post-nav-next">
+    <span class="post-nav-label">下一篇</span>
+    {{ with $next }}
+      <a class="post-nav-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ else }}
+      <span class="post-nav-empty">已经是最后一篇</span>
+    {{ end }}
+  </div>
+</nav>

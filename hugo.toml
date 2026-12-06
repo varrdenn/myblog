@@ -1,177 +1,44 @@
-baseURL = "http://localhost:1313/"
-title = "Varden"
-theme = "LoveIt"
-themesDir = "themes"
-defaultContentLanguage = "zh-cn"
-locale = "zh-CN"
-hasCJKLanguage = true
-enableEmoji = true
-enableRobotsTXT = true
-enableGitInfo = false
-buildFuture = true
-ignoreErrors = ["error-remote-getjson"]
-ignoreLogs = ["warning-goldmark-raw-html"]
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = "VARDEN'S BLOG"
+theme = 'hugo-theme-yinyang-master'
 
 [markup.goldmark.renderer]
-  unsafe = true
-  hardWraps = true
-
-[markup.goldmark.extensions.passthrough]
-  enable = true
-  [markup.goldmark.extensions.passthrough.delimiters]
-    block = [['$$', '$$']]
-    inline = [['$', '$']]
-
-[pagination]
-  disableAliases = false
-  pagerSize = 10
-  path = "page"
-
-[related]
-  threshold = 20
-  includeNewer = true
-  toLower = false
-
-  [[related.indices]]
-    name = "tags"
-    weight = 100
-
-  [[related.indices]]
-    name = "categories"
-    weight = 80
-
-  [[related.indices]]
-    name = "date"
-    weight = 10
-
-[menu]
-  [[menu.main]]
-    weight = 1
-    identifier = "home"
-    pre = "<i class='fa fa-house-user' aria-hidden='true'></i>"
-    post = ""
-    name = "HOME"
-    url = "/"
-    title = ""
-  [[menu.main]]
-    weight = 2
-    identifier = "posts"
-    pre = "<i class='fa fa-book' aria-hidden='true'></i>"
-    post = ""
-    name = "Posts"
-    url = "/posts/"
-    title = ""
-
-  [[menu.main]]
-    weight = 3
-    identifier = "moments"
-    pre = "<i class='fa-solid fa-image' aria-hidden='true'></i>"
-    post = ""
-    name = "Moments"
-    url = "/moments/"
-    title = ""
-  [[menu.main]]
-    weight = 4
-    identifier = "follow"
-    pre = "<i class='fa-solid fa-star' aria-hidden='true'></i>"
-    post = ""
-    name = "Follows"
-    url = "/follows/"
-    title = ""
-  [[menu.main]]
-    weight = 5
-    identifier = "links"
-    pre = "<i class='fa-solid fa-share-nodes' aria-hidden='true'></i>"
-    post = ""
-    name = "Links"
-    url = "/links/"
-    title = ""
-  [[menu.main]]
-    weight = 6
-    identifier = "about"
-    pre = "<i class='fa fa-id-card' aria-hidden='true'></i>"
-    post = ""
-    name = "About"
-    url = "/about/"
-    title = ""
+unsafe = true
+hardWraps = true
 
 [params]
-  defaultTheme = "auto"
-  # Fingerprint generated CSS/JS so deployments cannot reuse a stale Lightbox bundle.
-  fingerprint = "sha512"
-  dateFormat = "2006-01-02"
-  title = "Varden"
-  description = "欢迎来到我的博客"
-  images = [""]
+headTitle = "VARDEN'S BLOG"
+description = "Keep it simple, but not simpler"
+mainSections = ["posts", "moments", "projects"]
+extraCSSFiles = ["css/content.css", "css/moments.css"]
 
-  [params.author]
-    name = "Varden"
-    email = ""
-    link = ""
+[[menu.main]]
+name = "About"
+url = "/about/"
+weight = 1
 
-  [params.header]
-    desktopMode = "fixed"
-    mobileMode = "auto"
+[[menu.main]]
+name = "Moments"
+url = "/moments/"
+weight = 2
 
-    [params.header.title]
-      name = "VARDEN'S BLOG"
-      pre = ""
-      post = ""
-      logo = ""
-      typeit = true
+[[menu.main]]
+name = "Posts"
+url = "/posts/"
+weight = 3
 
-  [params.home]
-    rss = 10
-    [params.home.profile]
-      enable = true
-      gravatarEmail = ""
-      avatarURL = ""
-      title = ""
-      subtitle = "欢迎来到我的博客"
-      typeit = false
-      social = true
-      disclaimer = ""
+[[menu.main]]
+name = "Projects"
+url = "/projects/"
+weight = 4
 
-  [params.social]
-    GitHub = ""
-    Email = ""
-    RSS = true
+[[menu.main]]
+name = "Reading"
+url = "/reading/"
+weight = 5
 
-  [params.page]
-    [params.page.toc]
-      enable = true
-      keepStatic = false
-    [params.page.comment]
-      enable = true
-    [params.page.comment.giscus]
-      enable = true
-      repo = "varrdenn/myblog"
-      repoId = "R_kgDOSzSANQ"
-      category = "Announcements"
-      categoryId = "DIC_kwDOSzSANc4C-qz6"
-      mapping = "pathname"
-      strict = "0"
-      reactionsEnabled = "1"
-      emitMetadata = "0"
-      inputPosition = "bottom"
-      lightTheme = "noborder_light"
-      darkTheme = "noborder_gray"
-      lang = "zh-CN"
-
-    [params.page.math]
-      enable = true
-      inlineLeftDelimiter = "$"
-      inlineRightDelimiter = "$"
-      blockLeftDelimiter = "$$"
-      blockRightDelimiter = "$$"
-
-    [params.page.library]
-      [params.page.library.js]
-        customJS = "js/custom.js"
-    [params.page.share]
-      enable = false
-
-  [params.footer]
-    enable = true
-    since = "2025"
-    license = ""
+[[menu.main]]
+name = "Watching"
+url = "/watching/"
+weight = 6

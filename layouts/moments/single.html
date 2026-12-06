@@ -1,46 +1,49 @@
-{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{ partial "head.html" . }}
 
-{{- define "content" -}}
-    {{- $params := .Scratch.Get "params" -}}
-    <article class="page single moment-detail">
-        {{- /* Back link */ -}}
-        <a href="{{ .Parent.RelPermalink }}" class="moment-back">
-            <i class="fas fa-arrow-left" aria-hidden="true"></i> 返回 Moments
-        </a>
+<body>
+  <article class="post {{ .Site.Language.Lang }} moment-detail" id="article">
+    <div class="row">
+      <div class="col-xs-12">
+        <div class="site-header">
+          {{ partial "header.html" . }}
+        </div>
 
-        {{- /* Title */ -}}
-        <h1 class="single-title animate__animated animate__flipInX">{{ .Title }}</h1>
+        <a href="{{ .Parent.RelPermalink }}" class="moment-back">← 返回 Moments</a>
 
-        {{- /* Date */ -}}
-        <div class="post-meta">
-            <div class="post-meta-line">
-                <i class="far fa-calendar-alt" aria-hidden="true"></i>&nbsp;<time>{{ .Date.Format "2006-01-02" }}</time>
+        <header class="post-header">
+          <h1 class="post-title">{{ .Title }}</h1>
+          <div class="row post-desc">
+            <div class="col-xs-6">
+              <time class="post-date" datetime="{{ .Date.Format "2006-01-02 15:04:05 MST" }}">
+                {{ .Date.Format "02 Jan 2006" }}
+              </time>
             </div>
-        </div>
+          </div>
+        </header>
 
-        {{- /* Images gallery - 九宫格 (thumbnails + incremental render + lightbox) */ -}}
-        {{- $imgs := partial "natural-sort.html" (.Resources.ByType "image") -}}
-        {{- if gt (len $imgs) 0 -}}
-            {{- partial "moment-gallery.html" (dict "imgs" $imgs) -}}
-        {{- end -}}
+        {{ $images := partial "natural-sort.html" (.Resources.ByType "image") }}
+        {{ if gt (len $images) 0 }}
+          {{ partial "moment-gallery.html" (dict "imgs" $images) }}
+        {{ end }}
 
-        {{- /* Content text below images */ -}}
-        <div class="content" id="content">
-            {{- dict "Content" .Content "Ruby" $params.ruby "Fraction" $params.fraction "Fontawesome" $params.fontawesome | partial "function/content.html" | safeHTML -}}
+        {{ with .Content }}
+        <div class="post-content markdown-body moment-description">
+          {{ . }}
         </div>
+        {{ end }}
 
-        {{- /* Footer nav */ -}}
-        <div class="moment-nav">
-            {{- with .PrevInSection -}}
-                <a href="{{ .RelPermalink }}" class="moment-nav-prev">
-                    <i class="fas fa-chevron-left" aria-hidden="true"></i> {{ .Title }}
-                </a>
-            {{- end -}}
-            {{- with .NextInSection -}}
-                <a href="{{ .RelPermalink }}" class="moment-nav-next">
-                    {{ .Title }} <i class="fas fa-chevron-right" aria-hidden="true"></i>
-                </a>
-            {{- end -}}
-        </div>
-    </article>
-{{- end -}}
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+  </article>
+
+  {{ partial "scripts.html" . }}
+
+  {{ if .Site.Params.extraBody }}
+  {{ .Site.Params.extraBody | safeHTML }}
+  {{ end }}
+</body>
+
+</html>

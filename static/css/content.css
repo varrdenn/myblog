@@ -1,0 +1,117 @@
+/* Preserve intentional line breaks in fenced text while wrapping long lines. */
+.markdown-body pre,
+.markdown-body pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  tab-size: 2;
+}
+
+/* Post table of contents */
+.post-with-toc {
+  max-width: 800px;
+}
+
+.post-layout {
+  display: block;
+}
+
+.post-layout.with-toc {
+  display: block;
+  position: relative;
+}
+
+.post-main {
+  min-width: 0;
+}
+
+.post-toc {
+  box-sizing: border-box;
+  position: fixed;
+  top: 180px;
+  left: calc(50% + 408px);
+  width: clamp(160px, calc(50vw - 420px), 220px);
+  max-height: calc(100vh - 3rem);
+  margin-top: 0;
+  padding-left: 1rem;
+  overflow: hidden;
+  border-left: 1px dashed var(--border-color);
+}
+
+.post-toc-title {
+  margin-bottom: 0.8rem;
+  color: var(--text-color);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.post-toc-content {
+  max-height: calc(100vh - 7rem);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+
+.post-toc-content nav,
+.post-toc-content ul {
+  margin: 0;
+}
+
+.post-toc-content ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.post-toc-content ul ul {
+  padding-left: 0.9rem;
+}
+
+.post-toc-content li {
+  margin: 0.3rem 0;
+  line-height: 1.45;
+}
+
+.post-toc-content a {
+  position: relative;
+  display: block;
+  padding: 0.16rem 0;
+  overflow-wrap: anywhere;
+  color: var(--secondary-text);
+  font-size: 0.78rem;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.post-toc-content a:hover {
+  color: var(--text-color);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.post-toc-content a.active {
+  color: var(--text-color);
+  font-weight: 800;
+}
+
+.post-toc-content a.active::before {
+  position: absolute;
+  top: 0.12rem;
+  bottom: 0.12rem;
+  left: -0.72rem;
+  width: 2px;
+  background: var(--text-color);
+  content: "";
+}
+
+.post-content :is(h2, h3, h4, h5, h6)[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 1140px) {
+  .post-toc {
+    display: none;
+  }
+}

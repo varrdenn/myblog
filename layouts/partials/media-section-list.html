@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{ partial "head.html" . }}
+
+<body>
+  <article class="posts media-section-list">
+    <div class="row">
+      <div class="col-xs-12">
+        {{ partial "header.html" . }}
+
+        {{ if not .Parent.IsHome }}
+        <a class="media-section-back" href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+        {{ end }}
+
+        <h1 class="media-section-title">{{ .Title }}</h1>
+        {{ with .Content }}
+        <div class="post-content markdown-body media-section-intro">
+          {{ . }}
+        </div>
+        {{ end }}
+
+        <div id="posts-list">
+          {{ range .Pages.ByDate.Reverse }}
+          <div class="row posts-line">
+            <div class="posts-date col-xs-3 col-sm-2">
+              <time datetime="{{ .Date.Format "2006-01-02 15:04:05 MST" }}">
+                {{ .Date.Format "Jan 02" }}
+              </time>
+            </div>
+            <div class="posts-title col-xs-9 col-sm-10">
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </div>
+          </div>
+          {{ else }}
+          <p>暂无内容。</p>
+          {{ end }}
+        </div>
+
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+  </article>
+
+  <style>
+    .media-section-back {
+      display: inline-block;
+      margin-top: 1rem;
+      color: var(--secondary-text);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .media-section-back:hover {
+      color: var(--text-color);
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .media-section-title {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .media-section-intro {
+      margin-bottom: 2rem;
+    }
+  </style>
+
+  {{ partial "scripts.html" . }}
+
+  {{ if .Site.Params.extraBody }}
+  {{ .Site.Params.extraBody | safeHTML }}
+  {{ end }}
+</body>
+
+</html>
