@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Documentaries on VARDEN&#39;S BLOG</title>
-		<link>http://localhost:7073/watching/documentaries/</link>
+		<link>http://localhost:1313/watching/documentaries/</link>
 		<description>Recent content in Documentaries on VARDEN&#39;S BLOG</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,6 +12,6 @@
 		
 			<lastBuildDate></lastBuildDate>
 		
-			<atom:link href="http://localhost:7073/watching/documentaries/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/watching/documentaries/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

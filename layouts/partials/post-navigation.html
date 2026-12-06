@@ -56,7 +56,12 @@
   }
 </style>
 
-<nav class="post-navigation" aria-label="文章翻页">
+<nav
+  class="post-navigation"
+  aria-label="文章翻页"
+  data-prev-url="{{ with $previous }}{{ .RelPermalink }}{{ end }}"
+  data-next-url="{{ with $next }}{{ .RelPermalink }}{{ end }}"
+>
   <div class="post-nav-item post-nav-prev">
     <span class="post-nav-label">上一篇</span>
     {{ with $previous }}
@@ -75,3 +80,35 @@
     {{ end }}
   </div>
 </nav>
+
+<script>
+  (() => {
+    const navigation = document.querySelector('.post-navigation[data-prev-url]');
+    if (!navigation) return;
+
+    document.addEventListener('keydown', (event) => {
+      if (event.defaultPrevented || event.repeat || event.isComposing) return;
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+
+      const target = event.target;
+      if (target instanceof Element && target.closest(
+        'input, textarea, select, [contenteditable=""], [contenteditable="true"], [role="textbox"]'
+      )) {
+        return;
+      }
+
+      if (document.querySelector('dialog[open], [role="dialog"][aria-modal="true"]')) {
+        return;
+      }
+
+      const url = event.key === 'ArrowLeft'
+        ? navigation.dataset.prevUrl
+        : navigation.dataset.nextUrl;
+
+      if (!url) return;
+      event.preventDefault();
+      window.location.assign(url);
+    });
+  })();
+</script>
