@@ -10,8 +10,8 @@ hardWraps = true
 [params]
 headTitle = "VARDEN'S BLOG"
 description = "Keep it simple, but not simpler"
-mainSections = ["posts", "moments", "projects"]
-extraCSSFiles = ["css/content.css", "css/moments.css"]
+mainSections = ["posts", "projects"]
+extraCSSFiles = ["css/content.css", "css/gallery.css"]
 
 [[menu.main]]
 name = "About"
@@ -19,8 +19,8 @@ url = "/about/"
 weight = 1
 
 [[menu.main]]
-name = "Moments"
-url = "/moments/"
+name = "Gallery"
+url = "/gallery/"
 weight = 2
 
 [[menu.main]]
