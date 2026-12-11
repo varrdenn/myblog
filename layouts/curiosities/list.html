@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{ partial "head.html" . }}
+
+<body>
+  <article class="posts curiosities-index" id="article">
+    <div class="row">
+      <div class="col-xs-12">
+        {{ partial "header.html" . }}
+
+        <header class="post-header">
+          <h1 class="post-title">{{ .Title }}</h1>
+        </header>
+
+        {{ with .Content }}
+        <div class="post-content markdown-body curiosities-intro">
+          {{ . }}
+        </div>
+        {{ end }}
+
+        <div class="curiosities-list">
+          {{ range .Pages.ByWeight }}
+          <a class="curiosity-row" href="{{ .RelPermalink }}">
+            <span class="curiosity-row-title">{{ .Title }}</span>
+            {{ with .Description }}
+            <span class="curiosity-row-description">{{ . }}</span>
+            {{ end }}
+          </a>
+          {{ else }}
+          <p class="curiosities-empty">内容整理中。</p>
+          {{ end }}
+        </div>
+
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+  </article>
+
+  {{ partial "scripts.html" . }}
+</body>
+
+</html>

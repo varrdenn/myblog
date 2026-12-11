@@ -13,6 +13,10 @@
      - Full-size originals load only when opened in the Lightbox (no neighbor preload).
 */ -}}
 {{- $imgs := .imgs -}}
+{{- $groupByMonth := true -}}
+{{- $showDates := true -}}
+{{- if isset . "groupByMonth" -}}{{- $groupByMonth = .groupByMonth -}}{{- end -}}
+{{- if isset . "showDates" -}}{{- $showDates = .showDates -}}{{- end -}}
 {{- $count := len $imgs -}}
 {{- if gt $count 0 -}}
     {{- $batchSize := 12 -}}
@@ -43,14 +47,25 @@
             {{- $date = printf "%s.%s.%s" $yr $mo $dyRaw -}}
             {{- $cap = printf "%s %s" $dy (substr $mn 0 3) -}}
         {{- end -}}
+        {{- if not $showDates -}}
+            {{- $mk = "ALL" -}}
+            {{- $mn = "" -}}
+            {{- $code = "" -}}
+            {{- $date = "" -}}
+            {{- $cap = "" -}}
+        {{- end -}}
         {{- /* dated sections (A) always come before the ARCHIVE section (B) */ -}}
-        {{- $okey := printf "%s%s" (cond (eq $mk "ARCHIVE") "B" "A") .sortKey -}}
+        {{- $okey := .sortKey -}}
+        {{- if $groupByMonth -}}
+            {{- $okey = printf "%s%s" (cond (eq $mk "ARCHIVE") "B" "A") .sortKey -}}
+        {{- end -}}
         {{- $items = $items | append (dict "md" $md.RelPermalink "full" $r.RelPermalink "w" $md.Width "h" $md.Height "alt" $title "title" $title "mk" $mk "mn" $mn "code" $code "date" $date "cap" $cap "yr" $yr "mo" $mo "dy" $dy "okey" $okey) -}}
     {{- end -}}
     {{- $items = sort $items "okey" -}}
 
-    <div class="gallery-photo-grid" id="gallery-photo-grid">
+    <div class="gallery-photo-grid" id="gallery-photo-grid" data-group-by-month="{{ $groupByMonth }}">
         {{- $firstItems := first $batchSize $items -}}
+        {{- if $groupByMonth -}}
         {{- $prevMK := "" -}}
         {{- range $idx, $item := $firstItems -}}
             {{- if ne $item.mk $prevMK -}}
@@ -83,6 +98,23 @@
         {{- if gt (len $firstItems) 0 -}}
                 </div>
                 </section>
+        {{- end -}}
+        {{- else -}}
+            <section class="gallery-month gallery-month-flat" data-mk="ALL">
+                <div class="gallery-month-grid">
+                    {{- range $idx, $item := $firstItems -}}
+                    <div class="gallery-grid-item" data-index="{{ $idx }}">
+                        <img src="{{ $item.md }}"
+                             loading="lazy" decoding="async"
+                             alt="{{ $item.alt }}"
+                             width="{{ $item.w }}" height="{{ $item.h }}">
+                        <div class="gallery-grid-cap">
+                            <span class="cap-title">{{ $item.title }}</span>
+                        </div>
+                    </div>
+                    {{- end -}}
+                </div>
+            </section>
         {{- end -}}
     </div>
     {{- if gt $count $batchSize -}}
@@ -122,6 +154,7 @@
         var dataEl = document.getElementById('gallery-images-data');
         var lb = document.getElementById('gallery-lightbox');
         if (!gallery || !dataEl || !lb) return;
+        var monthMode = gallery.getAttribute('data-group-by-month') !== 'false';
 
         var data = [];
         try { data = JSON.parse(dataEl.textContent || '[]'); } catch (err) { data = []; }
@@ -176,6 +209,18 @@
         }
 
         function getMonthSection(item) {
+            if (!monthMode) {
+                var flatSection = gallery.querySelector('.gallery-month[data-mk="ALL"]');
+                if (flatSection) return flatSection;
+                flatSection = document.createElement('section');
+                flatSection.className = 'gallery-month gallery-month-flat';
+                flatSection.setAttribute('data-mk', 'ALL');
+                var flatGrid = document.createElement('div');
+                flatGrid.className = 'gallery-month-grid';
+                flatSection.appendChild(flatGrid);
+                gallery.appendChild(flatSection);
+                return flatSection;
+            }
             var sec = gallery.querySelector('.gallery-month[data-mk="' + item.mk + '"]');
             if (sec) return sec;
             sec = document.createElement('section');
@@ -209,11 +254,11 @@
 
         function appendBatch() {
             var end = Math.min(rendered + BATCH, total);
-            var curKey = null;
+            var curKey = monthMode ? null : 'ALL';
             var curGrid = null;
             for (var i = rendered; i < end; i++) {
                 var item = data[i];
-                if (item.mk !== curKey) {
+                if (!curGrid || item.mk !== curKey) {
                     curGrid = getMonthSection(item).querySelector('.gallery-month-grid');
                     curKey = item.mk;
                 }

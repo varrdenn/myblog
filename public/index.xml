@@ -14,6 +14,41 @@
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>History</title>
+				<link>http://localhost:1313/curiosities/history/</link>
+				<pubDate>Tue, 14 Mar 2023 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/curiosities/history/</guid>
+				<description>&lt;p&gt;浪淘沙·北戴河&lt;/p&gt;&#xA;&lt;p&gt;〔近代〕毛泽东&lt;/p&gt;&#xA;&lt;p&gt;大雨落幽燕，白浪滔天，秦皇岛外打鱼船。一片汪洋都不见，知向谁边？&lt;/p&gt;&#xA;&lt;p&gt;往事越千年，魏武挥鞭，东临碣石有遗篇。萧瑟秋风今又是，换了人间。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Music</title>
+				<link>http://localhost:1313/curiosities/music/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/curiosities/music/</guid>
+				<description>&lt;p&gt;这个分区还在整理，之后会加入音乐相关的照片与记录。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Beauty</title>
+				<link>http://localhost:1313/curiosities/beauty/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/curiosities/beauty/</guid>
+				<description>&lt;p&gt;这个分区还在整理，之后会加入关于美的图片与片段。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>AI Playground</title>
+				<link>http://localhost:1313/curiosities/ai-playground/</link>
+				<pubDate>Thu, 24 Apr 2025 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/curiosities/ai-playground/</guid>
+				<description>&lt;p&gt;1&lt;/p&gt;&#xA;&lt;p&gt;prompt&lt;/p&gt;&#xA;&lt;p&gt;请你画一张极其平凡无奇的iPhone自拍照，没有明确的主体或构图感&amp;ndash;就像是随手一拍的快照。照片略带运动模糊，阳光或店内灯光不均导致轻微曝光过度。角度尴尬、构图混乱，整体呈现出一种刻意的平庸感-就像是从口袋里拿手机时不小心拍到的一张自拍。主角是【？】，晚上，旁边是【？】。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Random Finds</title>
+				<link>http://localhost:1313/curiosities/random-finds/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/curiosities/random-finds/</guid>
+				<description>&lt;p&gt;这个分区还在整理，之后会加入随机收集的图片与片段。&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Gallery</title>
 				<link>http://localhost:1313/gallery/</link>
 				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
@@ -483,13 +518,6 @@
 				<description>&lt;p&gt;2025-04-29「大明王朝」的观看记录与笔记存档（电视剧）。&lt;/p&gt;&#xA;&lt;h2 id=&#34;笔记&#34;&gt;笔记&lt;/h2&gt;&#xA;&lt;p&gt;“为官三思，思危、思退、思变”，“置之死地而后生”。&lt;/p&gt;&#xA;&lt;!-- AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;1.webp&#34; alt=&#34;《大明王朝》&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;%E5%A4%A7%E6%98%8E%E7%8E%8B%E6%9C%9D-20250429.png&#34; alt=&#34;《大明王朝》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;!-- END-AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;</description>
 			</item>
 			<item>
-				<title>AI生图</title>
-				<link>http://localhost:1313/2025-04-24-ai%E7%94%9F%E5%9B%BE/</link>
-				<pubDate>Thu, 24 Apr 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/2025-04-24-ai%E7%94%9F%E5%9B%BE/</guid>
-				<description>&lt;p&gt;1&lt;/p&gt;&#xA;&lt;p&gt;prompt&lt;/p&gt;&#xA;&lt;p&gt;请你画一张极其平凡无奇的iPhone自拍照，没有明确的主体或构图感&amp;ndash;就像是随手一拍的快照。照片略带运动模糊，阳光或店内灯光不均导致轻微曝光过度。角度尴尬、构图混乱，整体呈现出一种刻意的平庸感-就像是从口袋里拿手机时不小心拍到的一张自拍。主角是【？】，晚上，旁边是【？】。&lt;/p&gt;</description>
-			</item>
-			<item>
 				<title>《大明风华》</title>
 				<link>http://localhost:1313/watching/tv/2025-04-14-%E5%A4%A7%E6%98%8E%E9%A3%8E%E5%8D%8E/</link>
 				<pubDate>Mon, 14 Apr 2025 00:00:00 +0000</pubDate>
@@ -649,13 +677,6 @@
 				<pubDate>Thu, 13 Apr 2023 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/projects/2023-04-13-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B/</guid>
 				<description>&lt;p&gt;2023 年，海外 OpenAI 与 Anthropic 几乎同时发布大模型产品，GPT-4 与 Claude。Google 先后推出 Bard，并于年底推出 Gemini 1.0。国内市场，百度发布文心一言，阿里巴巴推出 Qwen，智谱 AI 推出 ChatGLM，字节跳动的豆包也相继登场。而那个两年后凭借 DeepSeek-R1 震惊世界的 DeepSeek，在这一年才刚刚成立。这一年 Vibe Coding 词语还未出来，此时打数学建模竞赛的同学，还坚持老传统： Github+CSDN 以及不知名博客网站代码抄袭与修改，在比赛期间知乎 B 站各种社交网站有人打广告，然后跳转如&lt;strong&gt;面包多&lt;/strong&gt;/&lt;strong&gt;闲鱼&lt;/strong&gt;等网站卖思路。但话说回来，数学建模竞赛是我第一类自主报名的比赛，兴致盎然，心之所向。&lt;br&gt;&#xA;度过了大一学年迷茫而懵懂的新手期，进入大二后我开始主动寻找自己的兴趣方向。安理工有个校园活动“仰山社团纳新节”，通常在每年 11 月份于仰山广场举行。遗憾的是，大一刚入学时我还没有意识到自己可以通过参加社团活动来拓展兴趣，因此错过当年的纳新。不过，大二再加入也为时不晚。数学建模协会便是我在这次活动中接触到的社团之一。当时，我在活动现场加入了数学建模社团的 QQ 群。不久 lq 老师也在群里发布了招募信息，介绍自己正在筹备数学建模竞赛，并欢迎有兴趣的同学报名参加。就这样，我顺理成章地加入了数学建模竞赛的 QQ 群。后来，lq 老师从报名的同学中为大家分配队友，我也因此结识了阿 T 和阿 L。两位队友都来自自动化专业，我们三人就这样组成了最初的数学建模竞赛队伍。&lt;br&gt;&#xA;2023 年第十六届认证杯数学中国数学建模网络挑战赛（以下简称“&lt;mark&gt;认证杯&lt;/mark&gt;”），这个数学建模竞赛是 lq 老师推荐给在 QQ 群第一个比赛，主办单位是内蒙古自治区数学学会。比赛分为两个阶段，两个阶段统一报名，报名费为每队 100 元人民币，3 人组队平均每人约 33.33 元，当然比赛拿奖，学校会发补贴，所以报名费四舍五入等于免费。此外，本次认真杯 lq 老师有在明道楼（力学与光电物理学院）提供一个大教室。第一阶段始于4.13 周四晚上 20 点，结束于 4.16 周日晚上 20 点。晚上八点我们从被挤爆的官网下载试题文件夹，A 题碳板跑鞋，B 题考订文本，C 题心脏危险事件，D 题立体车库的自动调度问题（本题仅限专科组和爱好者组选用）。值得一提的是，两个阶段赛题会延续。那天晚上我们各种讨论，最终选择看起来比较“正常”的 C 题心脏危险事件，随后开始解题。晚上 23 点才回到本科宿舍，此时我了解到我舍友阿 W 也参加本次比赛，然后我们开始激烈讨论，甚至讨论到凌晨 0.30 左右。我了解到在化工学院之外有许多厉害的大佬（什么是大佬？当时我认为就是那些掌握各种我不会技能的同学），当时了解到有使用机器学习的同学尝试之解决 C 题，世界观受到冲击，我一个大二的同学怎么能比得过这种大佬？在匆匆向舍友请教完如何使用 excel 插件方方格子后，我有点小失眠，带着各种复杂情绪进入梦乡。4.14 周五白天我的队友有课，而我在上完一节专业课与实验课后，急匆匆赶到大教室搜索信息。随后两天我们绞尽脑汁，肆意挥霍我们的宝贵大脑，终于在 4.16 离比赛结束一小时前拼凑出文章&lt;a href=&#34;http://localhost:1313/projects/2023-04-13-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B/_assets/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B-20261114.pdf&#34;&gt;基于K-means聚类分析的心脏危险事件的研究&lt;/a&gt;并上交。第二阶段始于 5.18 周四晚上 20 点，结束于 5.21 周日晚上 20 点。我们在第一阶段的基础上改造，拼凑出文章&lt;a href=&#34;http://localhost:1313/projects/2023-04-13-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B/_assets/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B-20261114-1.pdf&#34;&gt;基于梯度提升算法的心脏事件危险程度的研究&lt;/a&gt;。值得一提的是，比赛那两天包括 520 和 521，因此我打趣道别人在过 520 和 521 我们在打&lt;mark&gt;认证杯&lt;/mark&gt;数学建模竞赛，笑死。&lt;br&gt;&#xA;第一阶段我们的研究思路相对直接，主要采用无监督学习方法探索心律失常数据的分类规律。我们首先利用 Python 对大量 Excel 数据文件进行批量读取，整理和合并，再借助 MATLAB 进行数据可视化，并提取心电功率谱密度数据的偏度，峰度等统计特征。在此基础上，利用 SPSS 中的 K-means 聚类算法，将除正常心搏以外的心律失常数据划分为四类。随后，结合心电波形特征及相关医学文献，尝试将聚类结果与具体心律失常类型建立对应关系。针对不同类型的危险程度，又进一步引入层次分析法（AHP），从心率稳定性、心跳速率和心跳强度三个维度构建评价体系，完成四类心律失常的危险程度排序。客观来看第一阶段的工作，说白了就是把数学建模的基本流程走了一遍：数据处理、提取特征、K-means 聚类，再用 AHP 排个危险程度。流程看着挺完整，但细究起来还是有点糙。K-means 分出来的四类，说到底只是数据上的分组，不能直接当成四种医学诊断；后面硬往具体心律失常类型上靠，多少有点靠文献对号入座的意思。AHP 也是一样，权重多少带点人为判断，最后排出来的危险等级，参考价值有，但没啥用。&lt;br&gt;&#xA;第二阶段我们则在第一阶段的基础上进行了方法上的调整，将研究重点转向有监督机器学习。首先，利用随机森林特征重要性分析筛选有效特征，保留偏度和峰度等指标，随后比较决策树、随机森林、GBDT、CatBoost、AdaBoost 等多种分类算法，最终选择梯度提升树（GBDT）建立六级心脏事件危险程度分类模型。论文报告经过参数调整后，模型训练结果的准确率达到 80.9%，精确率达到 81.5%。在此基础上，进一步利用 K-means 对第一级、第四级、第五级和第六级数据进行细分，分别设置 2、4、5、3 个聚类类别，并结合医学文献尝试识别具体的心律失常类型。第二阶段比第一阶段确实更像回事了，不再是单纯 K-means 聚类加 AHP 排序，而是先用 GBDT 判断危险等级，再用 K-means 细分心律失常类型，还比较了多种算法，做了特征筛选和误差分析。不过，模型也不是那么能打，尤其第五、六级的识别效果比较拉胯，分类表现不够均衡。后面聚类出来的类别依旧主要靠统计特征和医学文献去对号入座，缺少独立验证。简单说，框架搭起来了，但距离真正靠谱的医学识别还有云泥之别。&lt;br&gt;&#xA;说白了，这两阶段也不是单纯为了凑论文而堆算法，而是围绕同一个问题，一步步摸索着往前走：第一阶段用 K-means 聚类，第二阶段引入 GBDT 做危险等级分类，再进一步细分心律失常类型。虽然现在回头看，特征提取、模型验证和医学解释都有不少不成熟的地方，但好歹把数据处理、算法选择、建模分析这一整套流程完整折腾了一遍，也算是实打实地体验了一次数学建模。有趣的是，&lt;mark&gt;认证杯&lt;/mark&gt;两个阶段都还真拿了二等奖。嘻嘻。&lt;br&gt;&#xA;&lt;img src=&#34;_assets/%e6%95%b0%e5%ad%a6%e5%bb%ba%e6%a8%a1%e7%ab%9e%e8%b5%9b-20261114.png&#34; alt=&#34;数学建模竞赛&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;br&gt;&#xA;&lt;img src=&#34;_assets/%e6%95%b0%e5%ad%a6%e5%bb%ba%e6%a8%a1%e7%ab%9e%e8%b5%9b-20261114-1.png&#34; alt=&#34;数学建模竞赛&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>历史人物</title>
-				<link>http://localhost:1313/2023-03-14-%E5%8E%86%E5%8F%B2%E4%BA%BA%E7%89%A9/</link>
-				<pubDate>Tue, 14 Mar 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/2023-03-14-%E5%8E%86%E5%8F%B2%E4%BA%BA%E7%89%A9/</guid>
-				<description>&lt;p&gt;浪淘沙·北戴河&lt;/p&gt;&#xA;&lt;p&gt;〔近代〕毛泽东&lt;/p&gt;&#xA;&lt;p&gt;大雨落幽燕，白浪滔天，秦皇岛外打鱼船。一片汪洋都不见，知向谁边？&lt;/p&gt;&#xA;&lt;p&gt;往事越千年，魏武挥鞭，东临碣石有遗篇。萧瑟秋风今又是，换了人间。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>随笔-2023 年思考汇总</title>

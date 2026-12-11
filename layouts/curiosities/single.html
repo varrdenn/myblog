@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{ partial "head.html" . }}
+
+<body>
+  <article class="post {{ .Site.Language.Lang }} curiosities-page" id="article">
+    <div class="row">
+      <div class="col-xs-12">
+        <div class="site-header">
+          {{ partial "header.html" . }}
+        </div>
+
+        <header class="post-header">
+          <h1 class="post-title">{{ .Title }}</h1>
+        </header>
+
+        {{ with .Content }}
+        <div class="post-content markdown-body curiosities-description">
+          {{ . }}
+        </div>
+        {{ end }}
+
+        {{ $images := partial "natural-sort.html" (.Resources.ByType "image") }}
+        {{ if gt (len $images) 0 }}
+          {{ partial "gallery.html" (dict "imgs" $images "groupByMonth" false "showDates" false) }}
+        {{ else }}
+          <div class="curiosities-empty">图片整理中。</div>
+        {{ end }}
+
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+  </article>
+
+  {{ partial "scripts.html" . }}
+
+  {{ if .Site.Params.extraBody }}
+  {{ .Site.Params.extraBody | safeHTML }}
+  {{ end }}
+</body>
+
+</html>
