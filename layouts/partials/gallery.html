@@ -61,7 +61,11 @@
         {{- end -}}
         {{- $items = $items | append (dict "md" $md.RelPermalink "full" $r.RelPermalink "w" $md.Width "h" $md.Height "alt" $title "title" $title "mk" $mk "mn" $mn "code" $code "date" $date "cap" $cap "yr" $yr "mo" $mo "dy" $dy "okey" $okey) -}}
     {{- end -}}
-    {{- $items = sort $items "okey" -}}
+        {{- if $groupByMonth -}}
+        {{- $items = sort $items "okey" "desc" -}}
+        {{- else -}}
+        {{- $items = sort $items "okey" -}}
+        {{- end -}}
 
     <div class="gallery-photo-grid" id="gallery-photo-grid" data-group-by-month="{{ $groupByMonth }}">
         {{- $firstItems := first $batchSize $items -}}
