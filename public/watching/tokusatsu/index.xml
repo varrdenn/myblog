@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tokusatsu on VARDEN&#39;S BLOG</title>
-		<link>http://localhost:1313/watching/tokusatsu/</link>
+		<link>https://example.org/watching/tokusatsu/</link>
 		<description>Recent content in Tokusatsu on VARDEN&#39;S BLOG</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,33 +12,33 @@
 		
 			<lastBuildDate>Sat, 29 Aug 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/watching/tokusatsu/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://example.org/watching/tokusatsu/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>《初代奥特曼》</title>
-				<link>http://localhost:1313/watching/tokusatsu/2026-08-29-%E5%88%9D%E4%BB%A3%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
+				<link>https://example.org/watching/tokusatsu/2026-08-29-%E5%88%9D%E4%BB%A3%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
 				<pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/watching/tokusatsu/2026-08-29-%E5%88%9D%E4%BB%A3%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
+				<guid>https://example.org/watching/tokusatsu/2026-08-29-%E5%88%9D%E4%BB%A3%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
 				<description>&lt;!-- AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;1.webp&#34; alt=&#34;《初代奥特曼》&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1788002157561.png&#34; alt=&#34;《初代奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1788002161520.jpeg&#34; alt=&#34;《初代奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;!-- END-AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;</description>
 			</item>
 			<item>
 				<title>《盖亚奥特曼》</title>
-				<link>http://localhost:1313/watching/tokusatsu/2026-07-21-%E7%9B%96%E4%BA%9A%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
+				<link>https://example.org/watching/tokusatsu/2026-07-21-%E7%9B%96%E4%BA%9A%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
 				<pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/watching/tokusatsu/2026-07-21-%E7%9B%96%E4%BA%9A%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
+				<guid>https://example.org/watching/tokusatsu/2026-07-21-%E7%9B%96%E4%BA%9A%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
 				<description>&lt;!-- AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;1.webp&#34; alt=&#34;《盖亚奥特曼》&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;31ebce70a9cbff64e8a0c96f8d75851e74991092.jpg&#34; alt=&#34;《盖亚奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;86ef7e96a850794ecce16551583ddb643493109396671304.jpg&#34; alt=&#34;《盖亚奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1398173c39fd15d3692b34c1b5c1bc8f309134148.png&#34; alt=&#34;《盖亚奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;a2cd99fc5112dfea0dcb9acb87c01fd688821684.jpg&#34; alt=&#34;《盖亚奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;!-- END-AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;</description>
 			</item>
 			<item>
 				<title>《戴拿奥特曼》</title>
-				<link>http://localhost:1313/watching/tokusatsu/2026-07-19-%E6%88%B4%E6%8B%BF%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
+				<link>https://example.org/watching/tokusatsu/2026-07-19-%E6%88%B4%E6%8B%BF%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
 				<pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/watching/tokusatsu/2026-07-19-%E6%88%B4%E6%8B%BF%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
+				<guid>https://example.org/watching/tokusatsu/2026-07-19-%E6%88%B4%E6%8B%BF%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
 				<description>&lt;!-- AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;1.webp&#34; alt=&#34;《戴拿奥特曼》&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;a49eb7db7919b9a60d2c4f7ce064e6812008442817.png&#34; alt=&#34;《戴拿奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;b8be562b0a22c6366a18a88042057c3d434361545.jpg&#34; alt=&#34;《戴拿奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;bc3253afe2f1daab3436c489d9cb40e44662912.jpg&#34; alt=&#34;《戴拿奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;!-- END-AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;</description>
 			</item>
 			<item>
 				<title>《迪迦奥特曼》</title>
-				<link>http://localhost:1313/watching/tokusatsu/2026-07-10-%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
+				<link>https://example.org/watching/tokusatsu/2026-07-10-%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC/</link>
 				<pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/watching/tokusatsu/2026-07-10-%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
+				<guid>https://example.org/watching/tokusatsu/2026-07-10-%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC/</guid>
 				<description>&lt;p&gt;直到丽娜队员喊出大古的那一刻，所有胜利队队员才意识到加坦杰厄就是大古。&lt;/p&gt;&#xA;&lt;!-- AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;&#xD;&#xA;&lt;p&gt;&lt;img src=&#34;1.webp&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;eager&#34; fetchpriority=&#34;high&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1787416758780.jpeg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1787416777179.jpeg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;1787416781382.jpeg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC%2030%20%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B51.png&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC%2030%20%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B52.png&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;aimage-20260719000401349.png&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;CWC.jpg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;HMx2M6SbkAA7M4U.jpg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;HMx2M6TbcAAM5Gp.jpg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;zHJH1s7Ab0AAo-f3.jpg&#34; alt=&#34;《迪迦奥特曼》&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;&#xA;&lt;!-- END-AUTO-INSERTED-UNREFERENCED-IMAGES --&gt;</description>
 			</item>
 	</channel>

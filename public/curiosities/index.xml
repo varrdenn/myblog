@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Curiosities on VARDEN&#39;S BLOG</title>
-		<link>http://localhost:1313/curiosities/</link>
+		<link>https://example.org/curiosities/</link>
 		<description>Recent content in Curiosities on VARDEN&#39;S BLOG</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Thu, 24 Apr 2025 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/curiosities/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://example.org/curiosities/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>History</title>
-				<link>http://localhost:1313/curiosities/history/</link>
+				<link>https://example.org/curiosities/history/</link>
 				<pubDate>Tue, 14 Mar 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/curiosities/history/</guid>
+				<guid>https://example.org/curiosities/history/</guid>
 				<description>&lt;p&gt;浪淘沙·北戴河&lt;/p&gt;&#xA;&lt;p&gt;〔近代〕毛泽东&lt;/p&gt;&#xA;&lt;p&gt;大雨落幽燕，白浪滔天，秦皇岛外打鱼船。一片汪洋都不见，知向谁边？&lt;/p&gt;&#xA;&lt;p&gt;往事越千年，魏武挥鞭，东临碣石有遗篇。萧瑟秋风今又是，换了人间。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Music</title>
-				<link>http://localhost:1313/curiosities/music/</link>
+				<link>https://example.org/curiosities/music/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/curiosities/music/</guid>
+				<guid>https://example.org/curiosities/music/</guid>
 				<description>&lt;p&gt;这个分区还在整理，之后会加入音乐相关的照片与记录。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Beauty</title>
-				<link>http://localhost:1313/curiosities/beauty/</link>
+				<link>https://example.org/curiosities/beauty/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/curiosities/beauty/</guid>
+				<guid>https://example.org/curiosities/beauty/</guid>
 				<description>&lt;p&gt;这个分区还在整理，之后会加入关于美的图片与片段。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AI Playground</title>
-				<link>http://localhost:1313/curiosities/ai-playground/</link>
+				<link>https://example.org/curiosities/ai-playground/</link>
 				<pubDate>Thu, 24 Apr 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/curiosities/ai-playground/</guid>
+				<guid>https://example.org/curiosities/ai-playground/</guid>
 				<description>&lt;p&gt;1&lt;/p&gt;&#xA;&lt;p&gt;prompt&lt;/p&gt;&#xA;&lt;p&gt;请你画一张极其平凡无奇的iPhone自拍照，没有明确的主体或构图感&amp;ndash;就像是随手一拍的快照。照片略带运动模糊，阳光或店内灯光不均导致轻微曝光过度。角度尴尬、构图混乱，整体呈现出一种刻意的平庸感-就像是从口袋里拿手机时不小心拍到的一张自拍。主角是【？】，晚上，旁边是【？】。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Random Finds</title>
-				<link>http://localhost:1313/curiosities/random-finds/</link>
+				<link>https://example.org/curiosities/random-finds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/curiosities/random-finds/</guid>
+				<guid>https://example.org/curiosities/random-finds/</guid>
 				<description>&lt;p&gt;这个分区还在整理，之后会加入随机收集的图片与片段。&lt;/p&gt;</description>
 			</item>
 	</channel>
