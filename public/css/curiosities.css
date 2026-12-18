@@ -3,6 +3,11 @@
   max-width: 800px;
 }
 
+.curiosities-index .post-header,
+.curiosities-page .post-header {
+  margin-bottom: 1.5rem;
+}
+
 .curiosities-intro {
   margin-bottom: 2rem;
 }

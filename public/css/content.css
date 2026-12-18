@@ -110,6 +110,11 @@
   scroll-margin-top: 1.5rem;
 }
 
+/* Match the compact heading spacing used by the Reading and Watching pages. */
+.about-page .post-header {
+  margin-bottom: 1.5rem;
+}
+
 @media screen and (max-width: 1140px) {
   .post-toc {
     display: none;
